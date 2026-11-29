@@ -29,7 +29,7 @@ From construction companies to luxury hospitality, we transform ideas into profe
 
 A modern construction company website featuring a professional visual identity, premium layouts, and responsive design.
 
-**[View Live Website](https://kavora-construction-upload.vercel.app/)**
+**[View Live Website](https://kavora-construction.vercel.app/)**
 
 **[View Source Code](https://github.com/aurorastudiowebs/kavora-construction)**
 
