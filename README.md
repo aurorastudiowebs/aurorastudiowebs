@@ -31,7 +31,7 @@ A modern construction company website featuring a professional visual identity, 
 
 **[View Live Website](https://kavora-construction-upload.vercel.app/)**
 
-**[View Source Code](https://github.com/aurorastudiowebs)**
+**[View Source Code](https://github.com/aurorastudiowebs/kavora-construction)**
 
 ### 02. AURELIA — Alpine Retreat
 
