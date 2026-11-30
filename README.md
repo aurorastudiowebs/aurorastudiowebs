@@ -61,7 +61,8 @@ Interested in working together?
 
 **Aurora Studio — Web Design & Development**
 
-Instagram: aurorastudiowebs
+Instagram: @aurorastudiowebs
+
 GitHub: https://github.com/aurorastudiowebs
 
 ---
