@@ -25,13 +25,6 @@ From construction companies to luxury hospitality, we transform ideas into profe
 
 ## Featured Projects
 
-### 01. KAVORA — Construction
-
-A modern construction company website featuring a professional visual identity, premium layouts, and responsive design.
-
-**[View Live Website](https://kavora-construction.vercel.app/)**
-
-**[View Source Code](https://github.com/aurorastudiowebs/kavora-construction)**
 
 
 ## Technologies
