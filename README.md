@@ -25,6 +25,16 @@ From construction companies to luxury hospitality, we transform ideas into profe
 
 ## Featured Projects
 
+### HALDEN & CO. — Luxury Real Estate Website
+
+A premium luxury real estate website concept featuring exclusive properties, elegant typography, immersive architecture photography and a refined user experience.
+
+- **Category:** Real Estate · Website Design · UI/UX
+- **Technologies:** HTML5 · CSS3 · JavaScript
+- **Live Demo:** https://halden-co-demo.vercel.app/
+- **Source Code:** https://github.com/aurorastudiowebs/holden-co
+
+*An independent concept project by AURORA STUDIO.*
 
 
 ## Technologies
