@@ -34,7 +34,7 @@ A premium luxury real estate website concept featuring exclusive properties, ele
 - **Live Demo:** https://halden-co-demo.vercel.app/
 - **Source Code:** https://github.com/aurorastudiowebs/holden-co
 
-*An independent concept project by AURORA STUDIO.*
+*An Independent, Unofficial Redesign Concept by AURORA STUDIO.* 
 
 
 ## Technologies
