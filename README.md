@@ -18,57 +18,61 @@ From construction companies to luxury hospitality, we transform ideas into profe
 
 - Custom Website Design
 - Business & Corporate Websites
-- Luxury Hospitality Websites
+- E-commerce Development
 - Responsive Web Development
 - UI/UX Design
 - Website Optimization
 
 ## Featured Projects
 
-### HALDEN & CO. — Luxury Real Estate Website
+### HALDEN & CO. — Luxury Real Estate
 
-A premium luxury real estate website concept featuring exclusive properties, elegant typography, immersive architecture photography and a refined user experience.
+A premium real estate website concept featuring exclusive properties, elegant typography and immersive architecture photography.
 
 - **Category:** Real Estate · Website Design · UI/UX
 - **Technologies:** HTML5 · CSS3 · JavaScript
 - **Live Demo:** https://halden-co-demo.vercel.app/
 - **Source Code:** https://github.com/aurorastudiowebs/holden-co
 
-*An Independent, Unofficial Redesign Concept by AURORA STUDIO.* 
-### RHODE — Luxury Skincare E-commerce Website
+*Independent, unofficial redesign concept by AURORA STUDIO.*
 
-A premium skincare e-commerce website concept featuring elegant product presentations, a distinctive burgundy and blush color palette, refined typography and a seamless shopping experience.
+### RHODE — Luxury Skincare E-commerce
 
-- **Category:** Beauty & Skincare · E-commerce · Website Design · UI/UX
+A premium skincare e-commerce concept featuring elegant product presentations, burgundy and blush aesthetics, and a refined shopping experience.
+
+- **Category:** Beauty & Skincare · E-commerce · UI/UX
 - **Technologies:** HTML5 · CSS3 · JavaScript
 - **Live Demo:** https://rhode-demo.vercel.app/
 - **Source Code:** https://github.com/aurorastudiowebs/rhode-demo
 
-*An Independent, Unofficial Redesign Concept by AURORA STUDIO. Not affiliated with, endorsed by or connected to RHODE.*
-
-
-## Technologies
-
-- HTML5
-- CSS3
-- JavaScript
-- TypeScript
-- React
-- Next.js
-- Tailwind CSS
-- Git & GitHub
-- Vercel
-
-## Contact
-
-Interested in working together?
-
-**Aurora Studio — Web Design & Development**
-
-Instagram: @aurorastudiowebs
-
-GitHub: https://github.com/aurorastudiowebs
+*Independent, unofficial redesign concept by AURORA STUDIO. Not affiliated with RHODE.*
 
 ---
 
-*Crafted with attention to detail by Aurora Studio.*
+## All Projects
+
+A collection of independent website design and development projects created by AURORA STUDIO.
+
+| Project | Category | Live Demo | Source Code |
+|---|---|---|---|
+| HALDEN & CO. | Real Estate | [View](https://halden-co-demo.vercel.app/) | [GitHub](https://github.com/aurorastudiowebs/holden-co) |
+| RHODE | Beauty & Skincare | [View](https://rhode-demo.vercel.app/) | [GitHub](https://github.com/aurorastudiowebs/rhode-demo) |
+
+*More projects coming soon.*
+
+## Technologies
+
+HTML5 · CSS3 · JavaScript · TypeScript · React · Next.js · Tailwind CSS · Git · GitHub · Vercel
+
+## Contact
+
+**Aurora Studio — Web Design & Development**
+
+- **Instagram:** [@aurorastudiowebs](https://instagram.com/aurorastudiowebs)
+- **GitHub:** https://github.com/aurorastudiowebs
+
+---
+
+*Crafted with attention to detail by AURORA STUDIO.*
+
+*Projects inspired by existing brands are independent portfolio concepts and do not imply official partnerships or endorsements.*
