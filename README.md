@@ -35,6 +35,16 @@ A premium luxury real estate website concept featuring exclusive properties, ele
 - **Source Code:** https://github.com/aurorastudiowebs/holden-co
 
 *An Independent, Unofficial Redesign Concept by AURORA STUDIO.* 
+### RHODE — Luxury Skincare E-commerce Website
+
+A premium skincare e-commerce website concept featuring elegant product presentations, a distinctive burgundy and blush color palette, refined typography and a seamless shopping experience.
+
+- **Category:** Beauty & Skincare · E-commerce · Website Design · UI/UX
+- **Technologies:** HTML5 · CSS3 · JavaScript
+- **Live Demo:** https://rhode-demo.vercel.app/
+- **Source Code:** https://github.com/aurorastudiowebs/rhode-demo
+
+*An Independent, Unofficial Redesign Concept by AURORA STUDIO. Not affiliated with, endorsed by or connected to RHODE.*
 
 
 ## Technologies
