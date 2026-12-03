@@ -29,10 +29,6 @@ From construction companies to luxury hospitality, we transform ideas into profe
 
 A collection of independent website design and development projects created by AURORA STUDIO.
 
-## All Projects
-
-A collection of independent website design and development projects created by AURORA STUDIO.
-
 | **Project** | **Category** | **Live Demo** | **Source Code** |
 |---|---|---|---|
 | MARCHAL | Fine Dining & Hospitality | [View](https://marchal-demo.vercel.app/) | [GitHub](https://github.com/aurorastudiowebs/Marchal-demo)
