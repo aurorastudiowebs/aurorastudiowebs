@@ -35,6 +35,9 @@ A collection of independent website design and development projects created by A
 | HALDEN & CO. | Real Estate | [View](https://halden-co-demo.vercel.app/) | [GitHub](https://github.com/aurorastudiowebs/holden-co) |
 | RHODE | Beauty & Skincare | [View](https://rhode-demo.vercel.app/) | [GitHub](https://github.com/aurorastudiowebs/rhode-demo) |
 | Beauty Essence | Beauty & Skincare | [View](https://beauty-essence-demo.vercel.app//) | [GitHub](https://github.com/aurorastudiowebs/Beauty-Essence) |
+| Psalms Coffee | Coffee| [View](https://psalms-demo.vercel.app/) | [GitHub](https://github.com/aurorastudiowebs/Psalms-Coffee) |
+
+
 
 
 *More projects coming soon.*
