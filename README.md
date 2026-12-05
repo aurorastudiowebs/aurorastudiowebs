@@ -34,7 +34,7 @@ A collection of independent website design and development projects created by A
 | MARCHAL | Fine Dining & Hospitality | [View](https://marchal-demo.vercel.app/) | [GitHub](https://github.com/aurorastudiowebs/Marchal-demo)
 | HALDEN & CO. | Real Estate | [View](https://halden-co-demo.vercel.app/) | [GitHub](https://github.com/aurorastudiowebs/holden-co) |
 | RHODE | Beauty & Skincare | [View](https://rhode-demo.vercel.app/) | [GitHub](https://github.com/aurorastudiowebs/rhode-demo) |
-| Beauty Essence | Beauty & Skincare | [View](https://beauty-essence-demo.vercel.app//) | [GitHub]((https://github.com/aurorastudiowebs/Beauty-Essence)) |
+| Beauty Essence | Beauty & Skincare | [View](https://beauty-essence-demo.vercel.app//) | [GitHub](https://github.com/aurorastudiowebs/Beauty-Essence) |
 
 
 *More projects coming soon.*
